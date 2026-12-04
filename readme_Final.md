@@ -59,6 +59,17 @@ Ensure the `models` folder contains the pre-trained models (`galaxy_multi_input.
 5. In the **GALAXY GUIDE** tab: Explore information on galaxy types.
 6. Download a PDF report after analysis.
 
+## Data Downloads 📦
+
+The large data files are too big for the repository, so they are attached to the [v1.0 release](https://github.com/pooprism12/uronia-erovna/releases/tag/v1.0). Download them and place them in the `Urania Erovna Backend` folder.
+
+| File | Size | SHA-256 |
+|------|------|---------|
+| [data.zip](https://github.com/pooprism12/uronia-erovna/releases/download/v1.0/data.zip) | 1.4 GB | `ee5baf0457b275948c67f75b26418a0fb74a1cd917a18ebc1b733aa5e476d730` |
+| [processed_images.npy](https://github.com/pooprism12/uronia-erovna/releases/download/v1.0/processed_images.npy) | 156 MB | `912bd286929e6b0244695df35b0f99bd02f6c244ab96676d4f5194613a958279` |
+
+To check a download is intact, run `shasum -a 256 <file>` and compare it with the hash above.
+
 ## Small note when running the Back-End
 
 1. The backend MUST be ran through Google Colab since the configuration is set to its local storage
